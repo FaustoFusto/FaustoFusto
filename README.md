@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hola, soy Fausto
 
-<!--
-**FaustoFusto/FaustoFusto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de programación  
+💻 Aprendiendo desarrollo de software y Java  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologías que estoy aprendiendo
+
+- Java
+- Git y GitHub
+- Programación orientada a objetos
+- Markdown
+
+---
+
+## 📂 Proyectos
+
+- 🛒 CarritoDeCompras (Java)
+
+---
+
+## 📫 Contacto
+
+GitHub: https://github.com/FaustoFusto
+
+---
+
+⭐ Gracias por visitar mi perfil
